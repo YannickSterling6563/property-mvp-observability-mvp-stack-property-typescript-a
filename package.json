@@ -1,0 +1,13 @@
+{
+  "name": "property-mvp-observability",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "tsx src/property_workflow.ts",
+    "test": "tsx src/property_workflow.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "zod": "^3.23.8" },
+  "devDependencies": { "@types/node": "^22.10.1", "tsx": "^4.19.2", "typescript": "^5.6.3" }
+}
